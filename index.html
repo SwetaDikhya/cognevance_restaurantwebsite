@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tasty Bites | Restaurant</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <nav class="navbar">
+    <div class="logo">Tasty<span>Bites</span></div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#booking">Book a Table</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+</header>
+
+<section id="home" class="hero">
+  <div class="hero-content">
+    <h1>Delicious Food, <span>Delivered Fresh</span></h1>
+    <p>Experience the finest flavors crafted with love, right to your table.</p>
+    <a href="#menu" class="btn">Explore Menu</a>
+  </div>
+</section>
+
+<section class="slider-section">
+  <h2>Today's Specials</h2>
+  <div class="slider">
+    <div class="slide active">
+      <div class="slide-content">
+        <h3>Grilled Salmon</h3>
+        <p>Served with lemon butter sauce and seasonal veggies</p>
+      </div>
+    </div>
+    <div class="slide">
+      <div class="slide-content">
+        <h3>Truffle Pasta</h3>
+        <p>Creamy handmade pasta tossed in truffle oil</p>
+      </div>
+    </div>
+    <div class="slide">
+      <div class="slide-content">
+        <h3>Wood-fired Pizza</h3>
+        <p>Classic Margherita with fresh basil and mozzarella</p>
+      </div>
+    </div>
+  </div>
+  <div class="slider-dots" id="sliderDots"></div>
+</section>
+
+<section id="menu" class="section">
+  <h2>Our Menu</h2>
+  <div class="menu-grid">
+    <div class="menu-card">
+      <h3>Starters</h3>
+      <p class="dish">Bruschetta — ₹250</p>
+      <p class="dish">Garlic Bread — ₹180</p>
+      <p class="dish">Soup of the Day — ₹220</p>
+    </div>
+    <div class="menu-card">
+      <h3>Main Course</h3>
+      <p class="dish">Grilled Salmon — ₹650</p>
+      <p class="dish">Truffle Pasta — ₹480</p>
+      <p class="dish">Wood-fired Pizza — ₹420</p>
+    </div>
+    <div class="menu-card">
+      <h3>Desserts</h3>
+      <p class="dish">Chocolate Lava Cake — ₹280</p>
+      <p class="dish">Tiramisu — ₹300</p>
+      <p class="dish">Panna Cotta — ₹260</p>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="section about-section">
+  <h2>About Us</h2>
+  <p class="about-text">
+    Tasty Bites has been serving the community with authentic, chef-crafted
+    dishes since day one. We source fresh, local ingredients to bring you
+    a dining experience that's both comforting and memorable.
+  </p>
+</section>
+
+<section id="booking" class="section">
+  <h2>Book a Table</h2>
+  <form class="booking-form">
+    <input type="text" placeholder="Full Name" required>
+    <input type="tel" placeholder="Phone Number" required>
+    <input type="date" required>
+    <input type="time" required>
+    <select required>
+      <option value="" disabled selected>Number of Guests</option>
+      <option>1-2 Guests</option>
+      <option>3-4 Guests</option>
+      <option>5+ Guests</option>
+    </select>
+    <textarea placeholder="Special Requests (optional)" rows="4"></textarea>
+    <button type="submit" class="btn">Reserve Now</button>
+  </form>
+</section>
+
+<section id="contact" class="section">
+  <h2>Contact Us</h2>
+  <p class="about-text">123 Food Street, Flavor Town | +91 98765 43210 | hello@tastybites.com</p>
+</section>
+
+<footer>
+  <p>&copy; 2026 Tasty Bites. All rights reserved.</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
